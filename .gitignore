@@ -30,3 +30,9 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Generated leaderboard output
+leaderboard_*.txt
+format_report_*.txt
+incomplete_rounds_*.txt
+leaderboard_*.html
